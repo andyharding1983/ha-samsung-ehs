@@ -29,5 +29,6 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.14"
-      - run: pip install pytest-homeassistant-custom-component "pymodbus>=3.6.0"
+      # habluetooth 10 removed util.recover_adapter, which the HA test harness patches
+      - run: pip install pytest-homeassistant-custom-component "pymodbus>=3.6.0" "habluetooth<10"
       - run: pytest -q
