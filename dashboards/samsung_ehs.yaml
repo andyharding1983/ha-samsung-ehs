@@ -121,6 +121,18 @@ views:
       - entity: sensor.samsung_ehs_flow_target
         name: Flow target
         icon: mdi:thermometer-water
+    - type: history-graph
+      title: 'Flow: set vs actual, last 24 h'
+      hours_to_show: 24
+      grid_options:
+        columns: full
+      entities:
+      - entity: sensor.samsung_ehs_flow_setpoint
+        name: Setpoint sent
+      - entity: sensor.samsung_ehs_flow_target
+        name: Flow target
+      - entity: sensor.samsung_ehs_flow_temperature
+        name: Actual flow
     - type: custom:apexcharts-card
       grid_options:
         columns: full
