@@ -67,7 +67,7 @@ here and follow [Installation](#installation).
 
 ## Hardware
 
-* Samsung **MIM-B19N** (or MIM-B19NT) connected to the indoor unit's F1/F2 bus.
+* Samsung **MIM-B19N** (or MIM-B19NT) connected to the outdoor unit's F1/F2 bus.
 * A USB–RS485 adapter wired to the MIM-B19N's **R1/R2** terminals (A/B).
 * Serial settings are fixed by the module: **9600 baud, 8 data bits, even parity, 1 stop bit**.
 * The Modbus address is set with the DIP switches (SW4/SW5) plus the rotary switch (SW1).
